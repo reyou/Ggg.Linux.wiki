@@ -1,6 +1,8 @@
 ***
 * https://en.wikipedia.org/wiki/Chmod
 ***
+In Unix-like operating systems, **chmod is the command and system call which may change the access permissions to file system objects (files and directories)**. It may also alter special mode flags. The request is filtered by the **umask**. The name is an abbreviation of **change mode**.
+***
 ```
 Usage: chmod [OPTION]... MODE[,MODE]... FILE...
   or:  chmod [OPTION]... OCTAL-MODE FILE...
