@@ -1,4 +1,9 @@
 ***
+#### Checking Your Ubuntu Version From the Terminal
+```
+lsb_release -a 
+```
+***
 ```
 GNU bash, version 4.3.48(1)-release (x86_64-pc-linux-gnu)
 These shell commands are defined internally.  Type `help' to see this list.
