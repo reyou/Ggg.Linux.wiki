@@ -3,6 +3,13 @@
 ```
 lsb_release -a 
 ```
+```
+No LSB modules are available.
+Distributor ID: Ubuntu
+Description:    Ubuntu 18.04.1 LTS
+Release:        18.04
+Codename:       bionic
+```
 ***
 ```
 GNU bash, version 4.3.48(1)-release (x86_64-pc-linux-gnu)
