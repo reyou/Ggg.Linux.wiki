@@ -61,6 +61,74 @@ A star (*) next to a name means that the command is disabled.
 ```
 ***
 
+### Computer Info
+* https://www.tecmint.com/commands-to-collect-system-and-hardware-information-in-linux/  
+
+There are many other ways you can use to obtain information about your system hardware components. 
+Most of these commands use files in the **/proc** directory to extract system information.
+
+The **/proc** directory is a strange beast. It doesn't really exist, yet you can explore it. Its zero-length files are neither binary nor text, yet you can examine and display them. This special directory holds all the details about your Linux system, including its kernel, processes, and configuration parameters. 
+
+**Linux System Information**
+```
+$ uname --help
+$ uname -a
+```
+**Linux System Hardware Information**
+```
+$ sudo lshw
+$ sudo lshw -short
+$ sudo lshw -html > lshw.html
+$ lscpu
+```
+**Linux Block Device Information**
+Block devices are storage devices such as hard disks, flash drives etc. lsblk command is used to report information about block devices as follows.
+
+```
+$ lsblk
+$ lsblk -a
+$ lsusb
+$ lsusb -v
+```
+
+**PCI Devices Information**
+```
+$ lspci
+$ lspci -t
+$ lspci -v
+```
+
+**SCSI Devices Information**
+To view all your scsi/sata devices, use the lsscsi command as follows. 
+If you do not have lsscsi tool installed, run the following command to install it.
+```
+$ sudo apt-get install lsscsi
+$ lsscsi
+$ lsscsi -s
+```
+
+**SATA Devices**
+You can find some information about sata devices on your system as follows using the hdparm utility. 
+In the example below, I used the block device /dev/sda1 which the harddisk on my system.
+```
+$ sudo hdparm
+$ sudo hdparm /dev/sda1
+$ sudo hdparm -g /dev/sda1
+```
+
+**Linux File System Information**
+```
+$ sudo fdisk
+$ sudo fdisk -l
+```
+
+**Hardware Components**
+```
+$ sudo dmidecode 
+$ sudo dmidecode -t
+$ sudo dmidecode -t memory 
+```
+
 ### Restart 
 ```
 $ sudo reboot
