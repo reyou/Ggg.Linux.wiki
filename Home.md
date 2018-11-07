@@ -1,8 +1,5 @@
 ***
-#### Checking Your Ubuntu Version From the Terminal
-```
-lsb_release -a 
-```
+### Help
 ```
 No LSB modules are available.
 Distributor ID: Ubuntu
@@ -60,6 +57,11 @@ A star (*) next to a name means that the command is disabled.
  help [-dms] [pattern ...]                                                               { COMMANDS ; }
 ```
 ***
+
+#### Ubuntu Version 
+```
+lsb_release -a 
+```
 
 ### Computer Info
 * https://www.tecmint.com/commands-to-collect-system-and-hardware-information-in-linux/  
