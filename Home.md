@@ -60,3 +60,9 @@ A star (*) next to a name means that the command is disabled.
  help [-dms] [pattern ...]                                                               { COMMANDS ; }
 ```
 ***
+
+### Restart 
+```
+$ sudo reboot
+$ sudo poweroff
+```
