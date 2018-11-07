@@ -134,3 +134,6 @@ $ sudo dmidecode -t memory
 $ sudo reboot
 $ sudo poweroff
 ```
+
+### Network Configuration
+* https://www.tecmint.com/linux-network-configuration-and-troubleshooting-commands/
