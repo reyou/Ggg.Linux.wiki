@@ -122,6 +122,12 @@ $ sudo hdparm -g /dev/sda1
 ```
 $ sudo fdisk
 $ sudo fdisk -l
+# Shows the amount of disk space used and available on Linux file systems.
+$ sudo df
+# Display the amount of disk space used by the specified files and for each subdirectory
+$ sudo du 
+# Show disk space usage information for a btrfs based mount point/file system
+$ btrfs fi df /device/
 ```
 
 **Hardware Components**
