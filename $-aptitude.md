@@ -12,6 +12,8 @@ command at a terminal prompt:
 $ sudo aptitude
 ```
 ***
+![](https://i.imgur.com/5xSriT5.png)
+***
 ```
 $ sudo apt install aptitude
 
