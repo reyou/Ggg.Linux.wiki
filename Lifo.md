@@ -14,6 +14,11 @@ following to fit your needs: https://help.ubuntu.com/community/AutomaticSecurity
 
 The results of unattended-upgrades will be logged to **/var/log/unattended-upgrades** 
 
+Another useful package is apticron. **apticron will configure a cron job to email an administrator information**
+**about any packages on the system that have updates available**, as well as a summary of changes in each
+package.
+http://manpages.ubuntu.com/manpages/trusty/man1/apticron.1.html
+
 ***
 ### dpkg 
 is a package manager for Debian-based systems. It can **install, remove, and build packages**, but
