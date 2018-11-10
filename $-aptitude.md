@@ -1,4 +1,17 @@
 ***
+Launching Aptitude with no command-line options, will give you a menu-driven, text-based front-end to
+the Advanced Packaging Tool (APT) system. Many of the common package management functions, such
+as installation, removal, and upgrade, can be performed in Aptitude with single-key commands, which are
+typically lowercase letters.
+
+Aptitude is best suited for use in a non-graphical terminal environment to ensure proper functioning of the
+command keys. You may start the menu-driven interface of Aptitude as a normal user by typing the following
+command at a terminal prompt:
+
+```
+$ sudo aptitude
+```
+***
 ```
 $ sudo apt install aptitude
 
