@@ -1,5 +1,20 @@
 
 ***
+### Automatic Updates
+The **unattended-upgrades** package can be used to automatically install updated packages, and can be
+configured to update all packages or just install security updates. First, install the package by entering the
+following in a terminal:
+
+```
+sudo apt install unattended-upgrades
+```
+
+To configure unattended-upgrades, edit **/etc/apt/apt.conf.d/50unattended-upgrades** and adjust the
+following to fit your needs: https://help.ubuntu.com/community/AutomaticSecurityUpdates
+
+The results of unattended-upgrades will be logged to **/var/log/unattended-upgrades** 
+
+***
 ### dpkg 
 is a package manager for Debian-based systems. It can **install, remove, and build packages**, but
 unlike other package management systems, **it cannot automatically download and install packages** or their
