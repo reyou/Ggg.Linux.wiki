@@ -1,4 +1,9 @@
 ***
+The apt command is a powerful command-line tool, which works with Ubuntu's **Advanced Packaging Tool**
+(APT) performing such functions as installation of new software packages, upgrade of existing software
+packages, updating of the package list index, and even **upgrading the entire Ubuntu system**.
+***
+
 ```
 How do I search for available packages from the command-line?
 https://askubuntu.com/questions/160897/how-do-i-search-for-available-packages-from-the-command-line
