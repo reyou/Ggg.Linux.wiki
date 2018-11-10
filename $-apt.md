@@ -1,6 +1,27 @@
 ***
 * https://help.ubuntu.com/lts/serverguide/apt.html.en
 ***
+Actions of the apt command, such as installation and removal of packages, are logged in the **/var/log/dpkg.log**
+log file.
+***
+
+The APT package index is essentially a database of available packages
+from the repositories defined in the **/etc/apt/sources.list** file and in the **/etc/apt/sources.list.d**
+directory. To update the local package index with the latest changes made in the repositories, type the
+following:
+
+```
+sudo apt update
+```
+
+6 packages can be upgraded. Run 
+```
+apt list --upgradable 
+```
+to see them.
+
+Also, adding the **--purge** option to apt remove will remove the package configuration files as well. This
+may or may not be the desired effect, so **use with caution**.
 
 The apt command is a powerful command-line tool, which works with Ubuntu's **Advanced Packaging Tool**
 (APT) performing such functions as installation of new software packages, upgrade of existing software
