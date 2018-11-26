@@ -1,9 +1,7 @@
-***
 * https://help.ubuntu.com/lts/serverguide/apt.html.en
-***
+
 Actions of the apt command, such as installation and removal of packages, are logged in the **/var/log/dpkg.log**
 log file.
-***
 
 The APT package index is essentially a database of available packages
 from the repositories defined in the **/etc/apt/sources.list** file and in the **/etc/apt/sources.list.d**
