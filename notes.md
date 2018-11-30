@@ -13,7 +13,7 @@ configured to update all packages or just install security updates. First, insta
 following in a terminal:
 
 ```
-sudo apt install unattended-upgrades
+$ sudo apt install unattended-upgrades
 ```
 
 To configure unattended-upgrades, edit **/etc/apt/apt.conf.d/50unattended-upgrades** and adjust the
