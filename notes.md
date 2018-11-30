@@ -1,5 +1,5 @@
-* VirtualBox Shared Clipboard not working in Ubuntu
-  * https://askubuntu.com/questions/533071/virtualbox-4-12-shared-clipboard-not-working-in-ubuntu14-04  
+#### VirtualBox Shared Clipboard not working in Ubuntu
+https://askubuntu.com/questions/533071/virtualbox-4-12-shared-clipboard-not-working-in-ubuntu14-04  
 
 ```
 $ sudo apt-get install virtualbox-guest-dkms
