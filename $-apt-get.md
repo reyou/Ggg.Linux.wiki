@@ -37,7 +37,7 @@ Security details are available in apt-secure(8).
 This APT has Super Cow Powers.
 ```
 ***
-##### What is the difference between apt-get update and upgrade?
+#### What is the difference between apt-get update and upgrade?
 https://askubuntu.com/questions/94102/what-is-the-difference-between-apt-get-update-and-upgrade  
 
 You should first run update, then upgrade. Neither of them automatically runs the other.
