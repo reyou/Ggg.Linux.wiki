@@ -1,4 +1,4 @@
-### Install and Uninstall 
+### Install 
 https://docs.docker.com/install/linux/docker-ce/ubuntu/  
 Older versions of Docker were called docker or docker-engine. If these are installed, uninstall them:
 ```
