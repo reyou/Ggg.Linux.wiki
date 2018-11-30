@@ -35,17 +35,17 @@ Information about how to configure sources can be found in sources.list(5).
 Package and version choices can be expressed via apt_preferences(5).
 Security details are available in apt-secure(8).
 This APT has Super Cow Powers.
-
-//=============================================================================
-What is the difference between apt-get update and upgrade?
-https://askubuntu.com/questions/94102/what-is-the-difference-between-apt-get-update-and-upgrade
-You should first run update, then upgrade. Neither of them automatically runs the other.
-
-apt-get update updates the list of available packages and their versions, but 
-it does not install or upgrade any packages.
-apt-get upgrade actually installs newer versions of the packages you have. After 
-updating the lists, the package manager knows about available updates for the 
-software you have installed. This is why you first want to update.
-//=============================================================================
 ```
 ***
+What is the difference between apt-get update and upgrade?
+https://askubuntu.com/questions/94102/what-is-the-difference-between-apt-get-update-and-upgrade  
+
+You should first run update, then upgrade. Neither of them automatically runs the other.
+
+**apt-get update** updates the list of available packages and their versions, but 
+it does not install or upgrade any packages.
+
+**apt-get upgrade** actually installs newer versions of the packages you have. 
+
+After updating the lists, the package manager knows about available updates for the 
+software you have installed. This is why you first want to update.
