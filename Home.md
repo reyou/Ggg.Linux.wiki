@@ -1,3 +1,10 @@
+### How to open a folder in linux via terminal? 
+Opening current folder
+```
+$ nautilus .
+$ nautilus folder1
+```
+
 ***
 ### Help
 ```
