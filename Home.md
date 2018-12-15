@@ -1,3 +1,7 @@
+### How to open a file with “sudo”?
+```
+$ sudo gedit /etc/nginx/nginx.conf
+```
 ### How to copy files via terminal?
 ```
 $ sudo cp -i /home/levan/kdenlive/untitelds.mpg /media/sda3/SkyDrive/
