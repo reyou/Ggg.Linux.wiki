@@ -1,3 +1,16 @@
+### root folder access via gui
+* https://askubuntu.com/questions/422950/root-folder-access-via-gui
+
+```
+Try one of the below commands,
+
+$ gksu nautilus
+or
+$ sudo -i nautilus
+
+It is an GUI way of navigating through directories with root access.
+```
+
 ### How to open a file with “sudo”?
 ```
 $ sudo gedit /etc/nginx/nginx.conf
