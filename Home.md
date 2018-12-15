@@ -5,7 +5,7 @@ $ sudo gedit /etc/nginx/nginx.conf
 ### How to copy files via terminal?
 ```
 $ sudo cp -i /home/levan/kdenlive/untitelds.mpg /media/sda3/SkyDrive/
-$ sudo cp -i ~/Downloads/sample.png /data
+$ sudo cp -i example.png /data
 ```
 
 ### How to open a folder in linux via terminal? 
