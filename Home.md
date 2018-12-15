@@ -1,3 +1,9 @@
+### How to copy files via terminal?
+```
+$ sudo cp -i /home/levan/kdenlive/untitelds.mpg /media/sda3/SkyDrive/
+$ sudo cp -i ~/Downloads/sample.png /data
+```
+
 ### How to open a folder in linux via terminal? 
 Opening current folder
 ```
