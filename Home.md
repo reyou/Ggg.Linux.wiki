@@ -1,3 +1,10 @@
+### How to run Visual Studio Code as root
+* https://askubuntu.com/questions/803343/how-to-run-visual-studio-code-as-root
+
+```
+$ sudo code --user-data-dir="~/.vscode-root"
+```
+
 ### root folder access via gui
 * https://askubuntu.com/questions/422950/root-folder-access-via-gui
 
