@@ -1,3 +1,14 @@
+* Title:	command line - What is the correct way to completely remove an application? - Ask Ubuntu
+  * Url:	https://askubuntu.com/questions/187888/what-is-the-correct-way-to-completely-remove-an-application
+
+```
+$ sudo apt-get purge packagename 
+$ sudo apt-get remove --purge packagename
+$ sudo aptitude remove packagename
+$ aptitude purge packagename
+```
+will remove about everything regarding the package packagename, but not the dependencies installed with it on installation. Both commands are equivalent.
+
 ***
 * https://linux.die.net/man/8/apt-get
 ***
