@@ -10,14 +10,14 @@ will remove about everything regarding the package packagename, but not the depe
 
 These commands,
 ```
-# <-- updates the locate database (index). harmless
-sudo updatedb                  
+# updates the locate database (index). **harmless**
+$ sudo updatedb                  
 
-# <-- locates the file 'application'. harmless
-sudo locate application        
+# locates the file 'application'. **harmless**
+$ sudo locate application        
 
-# <-- removes files/dirs recursively. dangerous.
-sudo rm -rf (file/folder name) 
+# removes files/dirs recursively. **dangerous**.
+$ sudo rm -rf (file/folder name) 
 ```
 are completely outside the scope of the package management. Do not remove files belonging to packages without using the package manager! It will get confused and is the wrong way to do things.
 
