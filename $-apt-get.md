@@ -2,8 +2,7 @@
   * Url:	https://askubuntu.com/questions/187888/what-is-the-correct-way-to-completely-remove-an-application
 
 ```
-$ sudo apt-get purge packagename 
-$ sudo apt-get remove --purge packagename
+$ sudo apt-get --purge autoremove packagename
 $ sudo apt-get remove "^application.*"
 ```
 will remove about everything regarding the package packagename, but not the dependencies installed with it on installation. Both commands are equivalent.
