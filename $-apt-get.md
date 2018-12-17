@@ -5,7 +5,7 @@
 $ sudo apt-get purge packagename 
 $ sudo apt-get remove --purge packagename
 $ sudo aptitude remove packagename
-$ aptitude purge packagename
+$ sudo aptitude purge packagename
 ```
 will remove about everything regarding the package packagename, but not the dependencies installed with it on installation. Both commands are equivalent.
 
