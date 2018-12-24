@@ -74,7 +74,7 @@ $RANDOM - Returns a different random number each time is it referred to.
 $LINENO - Returns the current line number in the Bash script.
 ```
 
-### How to run Visual Studio Code as root
+### How to run Visual Studio Code as root, VSCode, vs code
 * https://askubuntu.com/questions/803343/how-to-run-visual-studio-code-as-root
 
 ```
