@@ -1,3 +1,19 @@
+### Adding trusted root certificates to the server
+  * Url:	https://manuals.gfi.com/en/kerio/connect/content/server-configuration/ssl-certificates/adding-trusted-root-certificates-to-the-server-1605.html
+
+```
+$ sudo cp /home/ggguser/Downloads/kubernetes-local.crt /usr/local/share/ca-certificates/
+$ sudo update-ca-certificates
+
+Updating certificates in /etc/ssl/certs...
+1 added, 0 removed; done.
+Running hooks in /etc/ca-certificates/update.d...
+
+Adding debian:kubernetes-local.pem
+done.
+done.
+```
+
 ### bash if statements
 
 * https://ryanstutorials.net/bash-scripting-tutorial/bash-if-statements.php
