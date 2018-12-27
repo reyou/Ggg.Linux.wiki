@@ -227,7 +227,9 @@ $ sudo hdparm /dev/sda1
 $ sudo hdparm -g /dev/sda1
 ```
 
-**Linux File System Information**
+### Linux File System Information
+Url:	https://explainshell.com/explain/1/df
+
 ```
 $ sudo fdisk
 $ sudo fdisk -l
