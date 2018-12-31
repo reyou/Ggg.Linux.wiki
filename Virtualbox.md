@@ -1,5 +1,5 @@
 ### Ggg.VirtualBox.Resize.ps1
-https://github.com/reyou/Ggg.Linux/blob/a6d22bd637270f236323fe9a6496e78b6fbe7d9d/utilities/Ggg.VirtualBox.Resize.ps1
+https://github.com/reyou/Ggg.Linux/blob/master/utilities/Ggg.VirtualBox.Resize.ps1
 
 * Title:	How to resize a virtualbox VDI disk under windows | derekmolloy.ie
   * Url:	http://derekmolloy.ie/resize-a-virtualbox-disk/
