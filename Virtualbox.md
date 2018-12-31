@@ -26,6 +26,8 @@ Then add the disk that you wish to resize under “Controller: SATA Controller�
 At this point it should look like Figure 2, where HomeOfficeUbuntu is the 
 “MyLinux.vdi” discussed above.
 
+![](http://derekmolloy.ie/wp-content/uploads/2013/04/VirtualBox-Settings.png)
+
 Press OK and start your GParted Virtual Machine and you should see it boot. 
 Choose Gparted Live (Default settings). 
 Choose all the default settings and your language of choice. 
