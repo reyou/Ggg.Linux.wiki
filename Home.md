@@ -1,3 +1,12 @@
+### command line - How to execute a Bash script from Github? - Ask Ubuntu
+* Url:	https://askubuntu.com/questions/992448/how-to-execute-a-bash-script-from-github
+
+Here's an example with clarifications:
+
+```
+$ wget -O - https://raw.githubusercontent.com/<username>/<project>/<branch>/<path>/<file> | bash
+```
+
 ### Adding trusted root certificates to the server
   * Url:	https://manuals.gfi.com/en/kerio/connect/content/server-configuration/ssl-certificates/adding-trusted-root-certificates-to-the-server-1605.html
 
