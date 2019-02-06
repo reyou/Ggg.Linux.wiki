@@ -113,6 +113,9 @@ $ sudo code --user-data-dir="~/.vscode-root"
 $ sudo apt-get install nautilus
 $ sudo -i nautilus
 
+# current user, folder browsing
+$ nautilus
+
 It is an GUI way of navigating through directories with root access.
 ```
 
