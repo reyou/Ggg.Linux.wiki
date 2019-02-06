@@ -110,6 +110,7 @@ $ sudo code --user-data-dir="~/.vscode-root"
 * https://askubuntu.com/questions/422950/root-folder-access-via-gui
 
 ```
+$ sudo apt-get install nautilus
 $ sudo -i nautilus
 
 It is an GUI way of navigating through directories with root access.
