@@ -1,3 +1,26 @@
+### cat /etc/apt/sources.list
+````
+$ cat /etc/apt/sources.list
+###### Ubuntu Main Repos
+deb http://us.archive.ubuntu.com/ubuntu/ bionic main restricted universe multiverse
+
+###### Ubuntu Update Repos
+deb http://us.archive.ubuntu.com/ubuntu/ bionic-security main restricted universe multiverse
+deb http://us.archive.ubuntu.com/ubuntu/ bionic-updates main restricted universe multiverse
+deb http://us.archive.ubuntu.com/ubuntu/ bionic-backports main restricted universe multiverse
+
+###### Ubuntu Partner Repo
+deb http://archive.canonical.com/ubuntu bionic partner
+deb [arch=amd64] https://download.docker.com/linux/ubuntu bionic stable
+# deb-src [arch=amd64] https://download.docker.com/linux/ubuntu bionic stable
+deb http://openresty.org/package/ubuntu bionic main
+# deb-src http://openresty.org/package/ubuntu bionic main
+
+````
+
+***
+
+
 * https://help.ubuntu.com/lts/serverguide/apt.html.en
 
 Actions of the apt command, such as installation and removal of packages, are logged in the **/var/log/dpkg.log**
