@@ -1,4 +1,4 @@
-### cat /etc/apt/sources.list
+### $ cat /etc/apt/sources.list
 ````
 $ cat /etc/apt/sources.list
 ###### Ubuntu Main Repos
