@@ -1,3 +1,32 @@
+### $ route
+
+````
+route
+Kernel IP routing table
+Destination     Gateway         Genmask         Flags Metric Ref    Use Iface
+default         _gateway        0.0.0.0         UG    100    0        0 enp0s3
+10.1.1.0        0.0.0.0         255.255.255.0   U     0      0        0 cbr0
+10.24.128.0     0.0.0.0         255.255.248.0   U     100    0        0 enp0s3
+10.61.142.0     0.0.0.0         255.255.255.0   U     0      0        0 lxdbr0
+10.211.55.0     0.0.0.0         255.255.255.0   U     0      0        0 lxdbr1
+172.17.0.0      0.0.0.0         255.255.0.0     U     0      0        0 docker0
+192.168.122.0   0.0.0.0         255.255.255.0   U     0      0        0 virbr0
+````
+
+### $ cat /etc/network/interfaces 
+
+````
+# interfaces(5) file used by ifup(8) and ifdown(8)
+auto lo
+iface lo inet loopback
+````
+
+### Ethernet Interface Settings
+
+````
+$ sudo apt install ethtool
+$ sudo ethtool eth0
+````
 
 * * * 
 
