@@ -1,3 +1,8 @@
+### process table
+
+![](https://i.imgur.com/CV3ABQC.png)
+
+* * * 
 ### command line - How to execute a Bash script from Github? - Ask Ubuntu
 * Url:	https://askubuntu.com/questions/992448/how-to-execute-a-bash-script-from-github
 
