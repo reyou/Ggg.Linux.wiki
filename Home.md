@@ -5,6 +5,8 @@
 * * * 
 ### command line - How to execute a Bash script from Github? - Ask Ubuntu
 * Url:	https://askubuntu.com/questions/992448/how-to-execute-a-bash-script-from-github
+* Title:	GNU Wget 1.20 Manual
+  * Url:	https://www.gnu.org/software/wget/manual/wget.html
 
 Here's an example with clarifications:
 
