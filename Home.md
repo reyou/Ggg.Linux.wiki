@@ -8,6 +8,14 @@
 ```
 export PATH="$PATH:/usr/local/openresty/nginx/sbin"
 ```
+
+if above not working
+```
+/etc/environment
+
+PATH="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/local/openresty/nginx/sbin"
+```
+
 * * * 
 ### process table
 
