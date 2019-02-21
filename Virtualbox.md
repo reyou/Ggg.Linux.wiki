@@ -1,3 +1,36 @@
+* Title:	How to access a shared folder in VirtualBox? - Ask Ubuntu
+  * Url:	https://askubuntu.com/questions/161759/how-to-access-a-shared-folder-in-virtualbox
+
+* Title:	Virtualbox Guest Shared Folders (Partial Solution)
+  * Url:	https://www.linuxliteos.com/forums/installing-linux-lite/virtualbox-guest-shared-folders-5548/
+
+On a working system these two services should be running
+```
+(systemctl | grep vbox)
+--------------------------
+vboxadd-service.service
+vboxadd.service
+```
+
+We need to start the additional service
+
+```
+sudo systemctl start vboxadd-service.service
+sudo systemctl enable vboxadd-service.service
+```
+If user is NOT a member of vboxsf group they can be added to the group as follows:
+```
+sudo adduser scott vboxsf
+```
+If user is already a member of vboxsf group sharing should now be working:
+
+```
+/media/sf_Downloads/
+```
+
+
+* * * 
+
 ### Ggg.VirtualBox.Resize.ps1
 https://github.com/reyou/Ggg.Linux/blob/master/utilities/Ggg.VirtualBox.Resize.ps1
 
