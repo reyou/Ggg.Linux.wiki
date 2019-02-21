@@ -1,3 +1,14 @@
+* Title:	**bash - Permanent PATH variable - Ask Ubuntu**
+  * Url:	https://askubuntu.com/questions/500775/permanent-path-variable
+
+```
+/root/.profile
+/home/aozdemir/.profile
+```
+```
+export PATH="$PATH:/usr/local/openresty/nginx/sbin"
+```
+* * * 
 ### process table
 
 ![](https://i.imgur.com/CV3ABQC.png)
