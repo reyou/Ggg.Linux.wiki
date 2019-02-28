@@ -1,3 +1,24 @@
+### Loopback Interface
+
+* Title:	Understanding the Loopback Interface - TechLibrary - Juniper Networks
+  * Url:	https://www.juniper.net/documentation/en_US/junos/topics/concept/interface-security-loopback-understanding.html
+
+The loopback interface is identified by the system as lo and has a default IP address of 127.0.0.1. It can be
+viewed using the ifconfig command.
+
+```
+ifconfig lo
+
+lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
+        inet 127.0.0.1  netmask 255.0.0.0
+        inet6 ::1  prefixlen 128  scopeid 0x10<host>
+        loop  txqueuelen 1000  (Local Loopback)
+        RX packets 1081353  bytes 366423839 (366.4 MB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1081353  bytes 366423839 (366.4 MB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+```
+* * * 
 ### /etc/resolv.conf
 If you require DNS for your temporary network configuration, you can add DNS server IP addresses in
 the file `/etc/resolv.conf` . In general, editing `/etc/resolv.conf` **directly is not recommended**, but this
