@@ -1,3 +1,14 @@
+### /etc/resolv.conf
+If you require DNS for your temporary network configuration, you can add DNS server IP addresses in
+the file `/etc/resolv.conf` . In general, editing `/etc/resolv.conf` **directly is not recommended**, but this
+is a temporary and non-persistent configuration. 
+
+```
+nameserver 8.8.8.8
+nameserver 8.8.4.4
+```
+
+* * *
 ### Network Configuration
 * https://www.tecmint.com/linux-network-configuration-and-troubleshooting-commands/
 
