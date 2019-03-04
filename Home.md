@@ -9,7 +9,7 @@ $ hw
 Hello, World!
 ```
 
-* Title:	**bash - Permanent PATH variable - Ask Ubuntu**
+### bash - Permanent PATH variable - Ask Ubuntu
   * Url:	https://askubuntu.com/questions/500775/permanent-path-variable
 
 Commands are usually stored in directories named bin, and a user’s personal programs are stored in a
