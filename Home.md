@@ -1,3 +1,14 @@
+### Creating the File and Running the Script
+
+```
+$ mkdir bin 
+$ PATH=$PATH:$HOME/bin
+$ echo echo Hello, World! > bin/hw
+$ chmod +x bin/hw
+$ hw
+Hello, World!
+```
+
 * Title:	**bash - Permanent PATH variable - Ask Ubuntu**
   * Url:	https://askubuntu.com/questions/500775/permanent-path-variable
 
