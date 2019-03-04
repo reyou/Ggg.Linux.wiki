@@ -1,6 +1,19 @@
 * Title:	**bash - Permanent PATH variable - Ask Ubuntu**
   * Url:	https://askubuntu.com/questions/500775/permanent-path-variable
 
+Commands are usually stored in directories named bin, and a user’s personal programs are stored in a
+bin subdirectory in the $HOME directory. To create that directory, use this command:
+```
+mkdir bin 
+```
+Now that it exists, it must be added to the PATH variable:
+```
+PATH=$PATH:$HOME/bin
+```
+For this change to be applied to every shell you open, add it to a file that the shell will source when it is
+invoked. This will be `.bash_profile, .bashrc, or .profile` depending on how bash is invoked. **These files**
+**are sourced only for interactive shells, not for scripts**.
+
 ```
 /root/.profile
 /home/aozdemir/.profile
