@@ -19,6 +19,7 @@ lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
         TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
 ```
 * * * 
+### DNS Client Configuration
 ### /etc/resolv.conf
 If you require DNS for your temporary network configuration, you can add DNS server IP addresses in
 the file `/etc/resolv.conf` . In general, editing `/etc/resolv.conf` **directly is not recommended**, but this
