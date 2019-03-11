@@ -1,3 +1,23 @@
+### Memory layout after MINIX 3 has been loaded from the disk into memory.
+
+The kernel, servers, and drivers are independently compiled and linked programs, listed on the left. Sizes are
+approximate and not to scale.
+
+![](https://i.imgur.com/yIyJY2w.png)
+
+### Makefile
+
+Each directory in the source tree contains a file named Makefile which directs the operation of
+the **UNIX-standard make utility**. The Makefile **controls compilation of files in its directory** and may
+also **direct compilation of files** in one or more subdirectories. 
+
+It can be summarized by saying that **make**:
+
+* Manages efficient compilation of programs involving multiple source files. 
+* Make assures that **all necessary files are compiled**. It tests previously compiled modules to see if they are up to date and recompiles any whose source files have been modified since the previous compilation. This **saves time by avoiding recompilation of files that do not need to be recompiled**. 
+* Finally, make directs the **combination of separately compiled modules** into an executable program and may also
+**manage installation of the completed program**.
+
 ### Creating the File and Running the Script
 
 ```
