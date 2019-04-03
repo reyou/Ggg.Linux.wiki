@@ -1,3 +1,12 @@
+### Find (and kill) all processes listening on a port - Today I Learned
+  * Url:	https://til.hashrocket.com/posts/e4c8c665a8-find-and-kill-all-processes-listening-on-a-port
+
+```
+$ sudo lsof -n | grep LISTEN
+$ sudo lsof -n -i4TCP:8080 | grep LISTEN
+$ lsof -n -i4TCP:8080 | grep LISTEN | awk '{ print $2 }' | xargs kill
+```
+
 ### Loopback Interface
 
 * Title:	Understanding the Loopback Interface - TechLibrary - Juniper Networks
