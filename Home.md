@@ -194,9 +194,19 @@ It is an GUI way of navigating through directories with root access.
 $ sudo gedit /etc/nginx/nginx.conf
 ```
 ### How to copy files via terminal?
+* Title:	explainshell.com - cp(1) - copy files and directories
+  * Url:	https://explainshell.com/explain/1/cp
+
 ```
 $ sudo cp -i /home/levan/kdenlive/untitelds.mpg /media/sda3/SkyDrive/
 $ sudo cp -i example.png /data
+```
+
+* Title:	cp - How do I copy folder with files to another folder in Unix/Linux? - Stack Overflow
+  * Url:	https://stackoverflow.com/questions/14922562/how-do-i-copy-folder-with-files-to-another-folder-in-unix-linux
+
+```
+$ cp -R path_to_source path_to_destination/
 ```
 
 ### How to open a folder in linux via terminal? 
