@@ -11,4 +11,6 @@
 * Title:	Bash Debug - Visual Studio Marketplace
   * Url:	https://marketplace.visualstudio.com/items?itemName=rogalmic.bash-debug
 
+* Title:	Baobab - Community Help Wiki
+  * Url:	https://help.ubuntu.com/community/Baobab#Installation
 
