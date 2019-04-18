@@ -215,6 +215,7 @@ $ sudo cp -i example.png /data
 
 ```
 $ cp -R path_to_source path_to_destination/
+$ cp -R /usr/qqq/ff/* /usr/qqq/ww/
 ```
 
 ### How to open a folder in linux via terminal? 
