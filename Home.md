@@ -1,3 +1,11 @@
+### Disk structures used for bootstrapping. 
+
+(a) Unpartitioned disk. The first sector is the bootblock.   
+(b) Partitioned disk. The first sector is the master boot record, also called masterboot.
+
+![](https://i.imgur.com/3wc1LIf.png)
+
+
 ### Memory layout after MINIX 3 has been loaded from the disk into memory.
 
 The kernel, servers, and drivers are independently compiled and linked programs, listed on the left. Sizes are
