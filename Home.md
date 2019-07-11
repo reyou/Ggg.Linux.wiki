@@ -1,3 +1,12 @@
+### Interrupt processing hardware on a 32-bit Intel PC
+In the figure, interrupt signals arrive on the various IRQ n lines shown at the right. The connection to the CPU's INT pin tells the processor that an interrupt has occurred. The **INTA** (interrupt acknowledge) signal from the CPU causes the controller responsible for the interrupt to put data on the system data bus telling the processor which service routine to execute. The interrupt controller chips are programmed during system initialization, when main calls `intr_init`.
+The programming determines the output sent to the CPU for a signal received on each of the input lines, as well as various other parameters of the controller's operation. 
+
+The data put on the bus is an **8-bit number**, used to index into a table of up to 256 elements. The MINIX 3 table has
+56 elements. Of these, 35 are actually used; the others are reserved for use with future Intel processors or for future enhancements to MINIX 3. On 32-bit Intel processors this table contains **interrupt gate descriptors**, each of which is an 8-byte structure with several fields.
+
+![](https://i.imgur.com/WeXYMyZ.png)
+
 ### Disk structures used for bootstrapping. 
 
 (a) Unpartitioned disk. The first sector is the bootblock.   
