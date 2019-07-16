@@ -1,3 +1,9 @@
+### interrupt
+(a) How a hardware interrupt is processed. 
+(b) How a system call is made.
+
+![](https://i.imgur.com/tSAQco6.png)
+
 ### Interrupt processing hardware on a 32-bit Intel PC
 In the figure, interrupt signals arrive on the various IRQ n lines shown at the right. The connection to the CPU's INT pin tells the processor that an interrupt has occurred. The **INTA** (interrupt acknowledge) signal from the CPU causes the controller responsible for the interrupt to put data on the system data bus telling the processor which service routine to execute. The interrupt controller chips are programmed during system initialization, when main calls `intr_init`.
 The programming determines the output sent to the CPU for a signal received on each of the input lines, as well as various other parameters of the controller's operation. 
