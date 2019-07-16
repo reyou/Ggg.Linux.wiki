@@ -1,3 +1,8 @@
+### scheduler maintains sixteen queues
+The scheduler maintains sixteen queues, one per priority level. Shown here is the initial queuing of processes as MINIX 3 starts up.
+
+![](https://i.imgur.com/ZYRu81H.png)
+
 ### system startup, interrupts, or system calls
 Restart is the common point reached after system startup, interrupts, or system calls. The most deserving process
 (which may be and often is a different process from the last one interrupted) runs next. Not shown in this diagram are interrupts that occur while the kernel itself is running.
