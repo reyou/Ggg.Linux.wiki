@@ -1,3 +1,9 @@
+### system startup, interrupts, or system calls
+Restart is the common point reached after system startup, interrupts, or system calls. The most deserving process
+(which may be and often is a different process from the last one interrupted) runs next. Not shown in this diagram are interrupts that occur while the kernel itself is running.
+
+![](https://i.imgur.com/JlOa59d.png)
+
 ### interrupt
 (a) How a hardware interrupt is processed. 
 (b) How a system call is made.
